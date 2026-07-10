@@ -1,0 +1,11 @@
+# Secrets — never commit the real env file
+.env
+
+# Local data if you run the stack from inside this repo checkout
+library/
+postgres/
+data/
+
+# Backup output
+backups/
+*.sql.gz
